@@ -2,10 +2,10 @@ Welcome to the UberCold wiki!
 
 # Game Mechanics----------------------------------
 
-Overall mechanic-
+Overall mechanic-  
 Similar game to SuperHot (time moves only when you move)
 
-Visual style-
+Visual style-  
 TBD
 
 Story?
