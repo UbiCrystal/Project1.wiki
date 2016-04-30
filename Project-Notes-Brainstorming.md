@@ -8,7 +8,6 @@ Overall mechanic-
 -swap between controllable players using controller input
 -player has to make decisions about which controllable player character to use
 
-Visual style-  
-TBD
+Visual style- Stylized Low-Poly
 
 Story?
