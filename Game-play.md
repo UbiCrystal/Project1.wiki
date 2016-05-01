@@ -1,0 +1,1 @@
+Make a global script so enemy's,bullets and animation playback speed can access the speed variable. Bullets and anything else can have custom multipliers for there own use
